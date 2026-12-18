@@ -1,0 +1,36 @@
+% Настройки PDF. Шрифт выбирается автоматически: Times New Roman
+% (Windows, macOS) или совместимый с ним Liberation Serif (Linux).
+\IfFontExistsTF{Times New Roman}{%
+  \setmainfont{Times New Roman}\setsansfont{Arial}%
+}{%
+  \setmainfont{Liberation Serif}\setsansfont{Liberation Sans}%
+}
+
+% Рисунки стоят там, где они описаны в тексте
+\usepackage{float}
+\floatplacement{figure}{H}
+
+% Номер в подпись добавляет scripts/document.lua
+\usepackage{caption}
+\captionsetup{labelformat=empty,labelsep=none,font=small}
+\captionsetup[longtable]{justification=raggedright,singlelinecheck=false,skip=4pt}
+
+% Таблицы: меньший кегль, одинарный интервал, воздух между строками
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small\singlespacing\setlength{\extrarowheight}{5pt}}
+
+% Красная строка во всех абзацах, компактные списки
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.25cm}
+
+% Список литературы
+\AtBeginEnvironment{CSLReferences}{\singlespacing}
+
+% Каждый раздел первого уровня начинается с новой страницы
+\pretocmd{\section}{\clearpage}{}{}
+
+% Переносы и длинные строки
+\emergencystretch=3em
+\sloppy

@@ -1,0 +1,20 @@
+body { max-width: 860px; margin: 0 auto; padding: 24px; font: 17px/1.6 "Times New Roman", "Liberation Serif", serif; color: #1f2a37; }
+h1 { margin-top: 2.2em; border-bottom: 2px solid #34506e; padding-bottom: .2em; }
+h1, h2, h3 { font-family: Arial, "Liberation Sans", sans-serif; line-height: 1.3; }
+h1 { font-size: 1.6em; } h2 { font-size: 1.25em; }
+a { color: #1d5a96; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1.5em 0; text-align: center; }
+figcaption { margin-top: .5em; font-size: .95em; }
+table { width: 100%; border-collapse: collapse; margin: 1.2em 0; font-size: .95em; }
+caption { text-align: left; margin-bottom: .4em; }
+th, td { border: 1px solid #9aa8b8; padding: 6px 9px; vertical-align: top; text-align: left; }
+th { background: #eaf1f8; }
+math[display="block"] { margin: 1em 0; overflow-x: auto; }
+#title-page { text-align: center; padding: 24px 0 40px; border-bottom: 1px solid #9aa8b8; margin-bottom: 24px; }
+#title-page .right { text-align: right; max-width: 520px; margin-left: auto; }
+#title-page .big { font-size: 1.5em; margin: 1.5em 0; }
+#title-page p { margin: .35em 0; }
+#TOC ul { list-style: none; padding-left: 1.2em; }
+.csl-entry { margin-bottom: .6em; }
+@media print { h1 { break-before: page; } }
