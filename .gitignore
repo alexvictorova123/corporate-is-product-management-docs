@@ -1,0 +1,10 @@
+/output/*.pdf
+/output/*.docx
+/output/*.html
+*.aux
+*.log
+*.toc
+*.out
+.DS_Store
+Thumbs.db
+~$*
