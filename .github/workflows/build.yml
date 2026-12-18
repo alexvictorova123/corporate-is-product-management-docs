@@ -1,0 +1,46 @@
+name: Сборка документации
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Получить файлы репозитория
+        uses: actions/checkout@v7
+
+      - name: Установить Pandoc
+        uses: pandoc/actions/setup@v1
+        with:
+          version: '3.10'
+
+      - name: Установить XeLaTeX и шрифты
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends \
+            texlive-xetex texlive-latex-extra texlive-lang-cyrillic \
+            texlive-fonts-recommended lmodern fonts-liberation
+
+      - name: Проверить проект
+        run: make check
+
+      - name: Собрать PDF, DOCX и HTML
+        run: make all
+
+      - name: Сохранить готовые документы
+        uses: actions/upload-artifact@v7
+        with:
+          name: documentation
+          path: |
+            output/*.pdf
+            output/*.docx
+            output/*.html
+          if-no-files-found: error
