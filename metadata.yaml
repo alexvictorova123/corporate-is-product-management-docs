@@ -1,0 +1,25 @@
+# Метаданные документа. Текст титульного листа лежит в docs/00-titulnyj-list.md
+lang: ru-RU
+pagetitle: Методология управления продуктом корпоративных информационных систем
+title-meta: Методология управления продуктом корпоративных информационных систем
+author-meta: Арабаджийска А. В.
+toc-title: Оглавление
+link-citations: true
+bibliography: references.bib
+csl: styles/gost-numeric.csl
+
+# Оформление PDF
+documentclass: extarticle
+fontsize: 14pt
+papersize: a4
+geometry:
+  - left=30mm
+  - right=15mm
+  - top=20mm
+  - bottom=20mm
+linestretch: 1.35
+indent: true
+colorlinks: true
+linkcolor: black
+citecolor: black
+urlcolor: NavyBlue

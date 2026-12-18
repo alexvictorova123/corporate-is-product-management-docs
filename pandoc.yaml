@@ -1,0 +1,26 @@
+# Общие настройки Pandoc. Порядок файлов в списке = порядок глав в документе.
+from: markdown+table_attributes
+standalone: true
+input-files:
+  - docs/00-titulnyj-list.md
+  - docs/01-terminy.md
+  - docs/02-vvedenie.md
+  - docs/03-predmetnaya-oblast.md
+  - docs/04-analiz-podhodov.md
+  - docs/05-metodologiya.md
+  - docs/06-modeli.md
+  - docs/07-prototip.md
+  - docs/08-rezultaty.md
+  - docs/09-vnedrenie.md
+  - docs/10-zaklyuchenie.md
+  - docs/11-istochniki.md
+  - docs/12-prilozhenie-a.md
+metadata-files:
+  - metadata.yaml
+filters:
+  - scripts/document.lua
+  - citeproc
+table-of-contents: true
+toc-depth: 2
+number-sections: true
+fail-if-warnings: true
