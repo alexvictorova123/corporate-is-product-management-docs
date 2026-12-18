@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 315" width="1000" height="315" font-family="Arial, 'Liberation Sans', sans-serif" font-size="22" fill="#1f2a37">
+  <title>Модель жизненного цикла КИС</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#34506e"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="315" fill="#ffffff"/>
+  <rect x="20" y="30" width="210" height="90" rx="8" fill="#eaf1f8" stroke="#34506e" stroke-width="2"/>
+  <text x="125.0" y="69.2" font-size="21" text-anchor="middle" fill="#1f2a37">1. Формирование</text>
+  <text x="125.0" y="95.5" font-size="21" text-anchor="middle" fill="#1f2a37">требований</text>
+  <path d="M230,75 L266,75" fill="none" stroke="#34506e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="270" y="30" width="210" height="90" rx="8" fill="#eaf1f8" stroke="#34506e" stroke-width="2"/>
+  <text x="375.0" y="69.2" font-size="21" text-anchor="middle" fill="#1f2a37">2. Планирование</text>
+  <text x="375.0" y="95.5" font-size="21" text-anchor="middle" fill="#1f2a37">изменений</text>
+  <path d="M480,75 L516,75" fill="none" stroke="#34506e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="520" y="30" width="210" height="90" rx="8" fill="#eaf1f8" stroke="#34506e" stroke-width="2"/>
+  <text x="625.0" y="82.3" font-size="21" text-anchor="middle" fill="#1f2a37">3. Реализация</text>
+  <path d="M730,75 L766,75" fill="none" stroke="#34506e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="770" y="30" width="210" height="90" rx="8" fill="#eaf1f8" stroke="#34506e" stroke-width="2"/>
+  <text x="875.0" y="69.2" font-size="21" text-anchor="middle" fill="#1f2a37">4. Оценка</text>
+  <text x="875.0" y="95.5" font-size="21" text-anchor="middle" fill="#1f2a37">результатов</text>
+  <path d="M875,120 L875,180 L125,180 L125,124" fill="none" stroke="#34506e" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+  <text x="500" y="169.0" font-size="20" text-anchor="middle" fill="#1f2a37">следующий цикл развития продукта</text>
+  <rect x="20" y="215" width="960" height="80" rx="8" fill="#fbf1dc" stroke="#34506e" stroke-width="2"/>
+  <text x="500.0" y="249.5" font-size="20" text-anchor="middle" fill="#1f2a37" font-weight="bold">Наблюдаемые показатели</text>
+  <text x="500.0" y="274.5" font-size="20" text-anchor="middle" fill="#1f2a37">сроки реализации изменений  ·  трудоёмкость работ  ·  достижение бизнес-целей</text>
+</svg>
